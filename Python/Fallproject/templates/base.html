@@ -21,10 +21,11 @@
       </div>
       <div class="drawer-body">
         <div class="nav nav-pills navbar-nav">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-          <a class="nav-link" href="#">Features</a>
-          <a class="nav-link" href="#">Pricing</a>
-          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          <a class="nav-link active" aria-current="page" href="{{url_for('index')}}">Home</a>
+          <a class="nav-link" href="{{url_for('ethical')}}">Ethical</a>
+          <a class="nav-link" href="{{url_for('legal')}}">Legal</a>
+          <a class="nav-link" href="{{url_for('philanthropic')}}">Philanthropic</a>
+          <a class="nav-link" href="{{url_for('economic')}}">economic</a>
         </div>
       </div>
     </dialog>
